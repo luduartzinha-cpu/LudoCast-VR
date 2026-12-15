@@ -2,35 +2,35 @@
 
 # LudoCast VR
 
-Jogue os jogos de VR do seu PC (SteamVR) no **Pico 4** ou no **Quest**, sem fio, pela rede Wi-Fi da sua casa.
+Play your PC's VR games (SteamVR) on a **Pico 4** or **Quest**, wirelessly over your home Wi-Fi.
 
-> ⚠️ **Versão beta:** já funciona, mas ainda pode ter erros.
+> ⚠️ **Beta:** it works, but you may still run into bugs.
 
 ## Download
 
-Baixe na página de **[versões (Releases)](../../releases/latest)**:
+Get the latest version from **[Releases](../../releases/latest)**:
 
-| Arquivo | Onde instalar |
+| File | Install it on |
 |---|---|
-| `LudoCast-VR-x.y.z-Setup.exe` | No PC (Windows 10 ou 11) |
-| `LudoCast-VR-x.y.z-Pico-Quest.apk` | No óculos (Pico 4, Quest 2, Quest Pro, Quest 3, Quest 3S) |
+| `LudoCast-VR-x.y.z-Setup.exe` | Your PC (Windows 10 or 11) |
+| `LudoCast-VR-x.y.z-Pico-Quest.apk` | Your headset (Pico 4, Quest 2, Quest Pro, Quest 3, Quest 3S) |
 
-## Como usar
+## How to use
 
-1. Instale o **Setup** no PC e abra o **LudoCast VR Streamer**.
-2. Coloque o app no óculos: pela aba **Instalar no headset** do programa do PC (com cabo USB), ou instalando o APK.
-3. Deixe o PC e o óculos na mesma rede, abra o **LudoCast VR** no óculos e escolha o seu PC.
-4. Quando o PC tiver uma versão nova, o óculos mostra o botão **Atualizar**.
+1. Run the **Setup** on your PC and open **LudoCast VR Streamer**.
+2. Put the app on your headset: use the **Install on headset** page in the PC app (USB cable), or sideload the APK.
+3. Keep the PC and the headset on the same network, open **LudoCast VR** on the headset and pick your PC.
+4. When your PC has a newer version, the headset shows an **Update** button.
 
-É preciso ter o **SteamVR** instalado no PC.
+**SteamVR** must be installed on the PC.
 
-## Créditos
+## Credits
 
-Feito por **Ludovica**, a partir do [RinCast](https://github.com/TheReal-Flo/RinCast) (© RinCast contributors, licença MIT; veja `LICENSE-RinCast.txt`). Também usa ALVR, Snapdragon Game Super Resolution, Opus, RNNoise, Monocypher, stb, JSON for Modern C++, OpenVR, Microsoft WebView2 e as fontes Inter e Material Symbols. Os avisos e as licenças completos vão junto com o programa.
+Made by **Ludovica**, built on [RinCast](https://github.com/TheReal-Flo/RinCast) (© RinCast contributors, MIT licence; see `LICENSE-RinCast.txt`). It also uses ALVR, Snapdragon Game Super Resolution, Opus, RNNoise, Monocypher, stb, JSON for Modern C++, OpenVR, Microsoft WebView2 and the Inter and Material Symbols fonts. Full notices and licences ship with the app.
 
 ---
 
-## English
+## Português
 
-Play your PC's SteamVR games on a **Pico 4** or **Quest**, wirelessly over your home Wi-Fi. **Beta.**
-Download the Setup (PC) and the APK (headset) from [Releases](../../releases/latest). Install the Setup, open LudoCast VR Streamer, install the headset app from its "Install on headset" page or sideload the APK, then open LudoCast VR on the headset and pick your PC. SteamVR is required. Built on [RinCast](https://github.com/TheReal-Flo/RinCast) (MIT).
+Jogue os jogos de VR do seu PC (SteamVR) no **Pico 4** ou no **Quest**, sem fio, pela rede Wi-Fi da sua casa. **Versão beta.**
+Baixe o Setup (PC) e o APK (óculos) em [Releases](../../releases/latest). Instale o Setup, abra o LudoCast VR Streamer, coloque o app no óculos pela aba "Instalar no headset" ou com o APK, depois abra o LudoCast VR no óculos e escolha o seu PC. Precisa do SteamVR.
