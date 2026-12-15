@@ -8,7 +8,7 @@ Play your PC's VR games (SteamVR) on a **Pico 4** or **Quest**, wirelessly over 
 
 ## Download
 
-Get the latest version from **[Releases](../../releases/latest)**:
+Get the latest version from **[Releases](../../releases)**:
 
 | File | Install it on |
 |---|---|
@@ -33,4 +33,4 @@ Made by **Ludovica**, built on [RinCast](https://github.com/TheReal-Flo/RinCast)
 ## Português
 
 Jogue os jogos de VR do seu PC (SteamVR) no **Pico 4** ou no **Quest**, sem fio, pela rede Wi-Fi da sua casa. **Versão beta.**
-Baixe o Setup (PC) e o APK (óculos) em [Releases](../../releases/latest). Instale o Setup, abra o LudoCast VR Streamer, coloque o app no óculos pela aba "Instalar no headset" ou com o APK, depois abra o LudoCast VR no óculos e escolha o seu PC. Precisa do SteamVR.
+Baixe o Setup (PC) e o APK (óculos) em [Releases](../../releases). Instale o Setup, abra o LudoCast VR Streamer, coloque o app no óculos pela aba "Instalar no headset" ou com o APK, depois abra o LudoCast VR no óculos e escolha o seu PC. Precisa do SteamVR.
